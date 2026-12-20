@@ -1,0 +1,12 @@
+.bottom-bar {
+  background-color: #164e36;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  margin-top: auto;
+}
+
+.bottom-bar h3 {
+  font-size: 14px;
+  font-weight: normal;
+}
